@@ -1,4 +1,4 @@
-# 🏥 Smart Health Appointment System
+#  Smart Health Appointment System
 
 A console-based **healthcare appointment booking system** written in **C++11** using **Object-Oriented Programming**. Patients can register and book appointments, doctors can view their schedules, and an admin manages doctors and monitors system records. All data is stored permanently in plain text files.
 
@@ -9,7 +9,7 @@ A console-based **healthcare appointment booking system** written in **C++11** u
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Features](#-features)
@@ -25,7 +25,7 @@ A console-based **healthcare appointment booking system** written in **C++11** u
 
 ---
 
-## 📖 About the Project
+##  About the Project
 
 Booking a doctor's appointment manually often causes double bookings, lost records and long waiting times. The **Smart Health Appointment System** solves this with a simple, menu-driven application that:
 
@@ -39,9 +39,9 @@ This project was developed as a **Project Based Learning (PBL)** assignment.
 
 ---
 
-## ✨ Features
+### Features
 
-### 👤 Patient
+###  Patient
 - Register with name, age, phone, username and password
 - Secure login with unique usernames
 - View the list of available doctors
@@ -49,17 +49,17 @@ This project was developed as a **Project Based Learning (PBL)** assignment.
 - View personal appointment history
 - Cancel an active appointment
 
-### 🩺 Doctor
+###  Doctor
 - Login with credentials created by the admin
 - View own profile details
 - View all appointments assigned to them
 
-### 🛠️ Admin
+###  Admin
 - Login with admin credentials
 - Add new doctors (name, specialization, username, password)
 - View all doctors, patients and appointments
 
-### ⚙️ System
+###  System
 - Automatic ID generation (`P001`, `D001`, `A001`)
 - Double-booking prevention for the same doctor, date and time
 - Cancelled appointments keep their record and free the slot
@@ -69,7 +69,7 @@ This project was developed as a **Project Based Learning (PBL)** assignment.
 
 ---
 
-## 🧠 OOP Concepts Used
+##  OOP Concepts Used
 
 | Concept | Where it is used |
 |---|---|
@@ -92,7 +92,7 @@ This project was developed as a **Project Based Learning (PBL)** assignment.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Smart-Health-Appointment-System/
@@ -111,7 +111,7 @@ Smart-Health-Appointment-System/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -145,7 +145,7 @@ smart_health.exe
 
 ---
 
-## 🕹️ Usage Guide
+##  Usage Guide
 
 On start you will see the main menu:
 
@@ -165,19 +165,19 @@ On start you will see the main menu:
 5. Log in as the doctor to see the scheduled appointment.
 6. Choose **Exit** from the main menu so all data is saved.
 
-### 🔑 Demo Admin Credentials
+###  Demo Admin Credentials
 
 | Username | Password |
 |---|---|
 | `admin` | `admin123` |
 
-### 🕒 Available Time Slots
+###  Available Time Slots
 
 `10:00 AM` · `11:00 AM` · `02:00 PM` · `03:00 PM`
 
 ---
 
-## 💾 Data Storage Format
+##  Data Storage Format
 
 Each record is stored on one line, with fields separated by the `|` character.
 
@@ -201,7 +201,7 @@ A001|P001|D001|25-12-2026|10:00 AM|Booked
 
 ---
 
-## 🖥️ Sample Output
+##  Sample Output
 
 ```
 ===============================================
@@ -225,7 +225,7 @@ Select your role: 1
 
 ---
 
-## ⚠️ Limitations and Future Scope
+##  Limitations and Future Scope
 
 **Current limitations**
 - Passwords are stored in plain text (acceptable for a college demo only)
@@ -245,7 +245,7 @@ Select your role: 1
 
 ---
 
-## 👥 Team
+##  Team
 
 | Name | Role |
 |---|---|
@@ -256,7 +256,7 @@ Select your role: 1
 
 ---
 
-## 📜 License
+##  License
 
 This project is created for educational purposes. You may use it under the [MIT License](LICENSE).
 
