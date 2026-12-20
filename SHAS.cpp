@@ -65,11 +65,10 @@ public:
 };
 
 
-// ============================================================
+
 // ROLE 1: PATIENT MODULE
 // Responsible for patient registration, login and profile data.
-// Team member: Syed Haider Ali
-// ============================================================
+
 
 class Patient : public User {
 private:
@@ -98,11 +97,10 @@ public:
 };
 
 
-// ============================================================
+
 // ROLE 2: DOCTOR MODULE
 // Responsible for doctor profile and doctor login.
-// Team member: Lakshya Pandey
-// ============================================================
+
 
 class Doctor : public User {
 private:
@@ -127,11 +125,11 @@ public:
 };
 
 
-// ============================================================
+
 // ROLE 3: APPOINTMENT MODULE
 // Stores booking details and booking status.
-// Team member: Paras Bora
-// ============================================================
+
+
 
 class Appointment {
 private:
@@ -183,11 +181,11 @@ public:
 };
 
 
-// ============================================================
+
 // GLOBAL DATA AND FIXED TIME SLOTS
 // Vectors hold records while the application is running.
 // Text files provide permanent storage between program runs.
-// ============================================================
+
 
 vector<Patient> patients;
 vector<Doctor> doctors;
@@ -250,11 +248,11 @@ void displayUser(const User& user) {
 }
 
 
-// ============================================================
+
 // FILE HANDLING
 // Each record is stored on one line.
 // The | character separates the fields.
-// ============================================================
+
 
 void savePatients() {
     ofstream file("patients.txt");
@@ -374,9 +372,9 @@ void saveAllData() {
 }
 
 
-// ============================================================
+
 // DISPLAY FUNCTIONS
-// ============================================================
+
 
 void showDoctors() {
     if (doctors.empty()) {
@@ -431,9 +429,8 @@ void showAllAppointments() {
 }
 
 
-// ============================================================
 // PATIENT MODULE FUNCTIONS
-// ============================================================
+
 
 // Registers a patient and saves the new record.
 void registerPatient() {
@@ -520,9 +517,7 @@ void viewPatientAppointments(const string& patientId) {
 }
 
 
-// ============================================================
 // APPOINTMENT MODULE FUNCTIONS
-// ============================================================
 
 // A slot is available if no active booking exists for the same
 // doctor, date and time. Cancelled bookings do not block a slot.
@@ -628,9 +623,9 @@ void cancelAppointment(const string& patientId) {
 }
 
 
-// ============================================================
+
 // PATIENT DASHBOARD
-// ============================================================
+
 
 void patientDashboard(int patientIndex) {
     string patientId = patients[patientIndex].getId();
@@ -688,9 +683,9 @@ void patientMenu() {
 }
 
 
-// ============================================================
+
 // DOCTOR MODULE FUNCTIONS
-// ============================================================
+
 
 // Returns the doctor's vector index after successful login.
 int doctorLogin() {
@@ -768,13 +763,11 @@ void doctorMenu() {
 }
 
 
-// ============================================================
+
 // ADMIN MODULE
-// Team member: Vandana Papnoi
-//
 // Admin can add doctors and view system records.
 // Demo credentials: admin / admin123
-// ============================================================
+
 
 void addDoctor() {
     cout << "\n--- Add New Doctor ---\n";
@@ -856,13 +849,13 @@ void adminMenu() {
 }
 
 
-// ============================================================
+
 // MAIN FUNCTION
 // Connects the Patient, Doctor, Appointment and Admin modules.
-// ============================================================
+
 
 int main() {
-    // Restore records saved during earlier runs.
+    
     loadData();
 
     cout << "\n";
