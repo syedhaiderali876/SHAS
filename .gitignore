@@ -1,0 +1,6 @@
+*.exe
+*.out
+smart_health
+patients.txt
+doctors.txt
+appointments.txt
