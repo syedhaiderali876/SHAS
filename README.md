@@ -121,7 +121,7 @@ Smart-Health-Appointment-System/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/syedhaiderali876/Smart-Health-Appointment-System.git
+git clone https://github.com/syedhaiderali876/SHAS.git
 cd Smart-Health-Appointment-System
 ```
 
